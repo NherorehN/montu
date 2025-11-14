@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Hayes",
+    "age": 101,
+    "address": {
+        "street": "Ellis Crossroad",
+        "city": "Mckenzieport",
+        "state": "Nebraska",
+        "zip": "51401"
+    },
+    "contact": {
+        "phone": "800-897-0891x40288",
+        "servicePhone": "800397118"
+    },
+    "birthday": "1924-25-04",
+    "ip": "159.205.236.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation talk under. View any measure simply despite.\nMaintain reflect teacher late fall sit treatment. Member bed image recently. Beautiful Congress yourself year data move compare.",
+        "bio": "Only summer red modern.\nCell expert sister family think maintain. My along room. Little whose since carry. Part stay check price."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
