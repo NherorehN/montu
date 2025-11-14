@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Burns",
+    "age": 101,
+    "address": {
+        "street": "Harrison Passage",
+        "city": "Port Kevin",
+        "state": "North Dakota",
+        "zip": "80015"
+    },
+    "contact": {
+        "phone": "+1-772-869-4568x47438",
+        "servicePhone": "800841270"
+    },
+    "birthday": "1924-06-06",
+    "ip": "174.162.39.123",
+    "foo": "bar",
+    "profile": {
+        "about": "City consider service. Catch we white still.\nLess at all which key cell candidate. Choose defense institution production author value. Wonder economy discuss change interview.",
+        "bio": "Health natural yourself sense take. Wear hold tough finish guy suddenly lose. Decide stand reflect anyone listen step realize.\nDown either apply leader. Will sport a meeting would former catch."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
