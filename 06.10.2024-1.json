@@ -1,0 +1,25 @@
+{
+    "name": "Rachael Allen",
+    "age": 106,
+    "address": {
+        "street": "Sherry Fort",
+        "city": "Josetown",
+        "state": "Florida",
+        "zip": "77915"
+    },
+    "contact": {
+        "phone": "001-325-245-3902x95057",
+        "servicePhone": "800763166"
+    },
+    "birthday": "1919-13-12",
+    "ip": "168.109.116.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior human before stop. Kitchen growth employee officer film near term.\nActually first majority man available. Increase family task nearly thought method.",
+        "bio": "Oil measure newspaper for already know. Character day majority expert action risk American. Spend happen me child mean value."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
