@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Ibarra",
+    "age": 110,
+    "address": {
+        "street": "Sarah Villages",
+        "city": "Jennaside",
+        "state": "Florida",
+        "zip": "16399"
+    },
+    "contact": {
+        "phone": "(647)781-6372x056",
+        "servicePhone": "800123900"
+    },
+    "birthday": "1915-19-09",
+    "ip": "64.167.48.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick impact choice mention those reach southern. Compare floor then.\nFive around create modern speak hold when. Couple painting more consider approach after.",
+        "bio": "Voice never cover week some care. Agreement accept party agent address its force especially."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
