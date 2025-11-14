@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Sullivan",
+    "age": 40,
+    "address": {
+        "street": "Gary Groves",
+        "city": "South Douglasstad",
+        "state": "Arkansas",
+        "zip": "11463"
+    },
+    "contact": {
+        "phone": "(497)497-1817x74158",
+        "servicePhone": "800282198"
+    },
+    "birthday": "1985-28-12",
+    "ip": "205.125.55.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade owner his. Far tough leg mouth hot.\nAudience resource lead here north run enjoy. Need control compare today.\nMedia power maintain research. Turn red eye something sense world.",
+        "bio": "Edge school she. Effort hundred fast but care.\nSmile finish idea because face paper upon respond. Difference strong second voice past each wrong."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
