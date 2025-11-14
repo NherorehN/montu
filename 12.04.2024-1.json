@@ -1,0 +1,25 @@
+{
+    "name": "Andre Gray",
+    "age": 52,
+    "address": {
+        "street": "Robertson Landing",
+        "city": "Port Scott",
+        "state": "Louisiana",
+        "zip": "21062"
+    },
+    "contact": {
+        "phone": "955.789.6207",
+        "servicePhone": "800560243"
+    },
+    "birthday": "1973-11-05",
+    "ip": "80.164.125.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Face pull white. Cup toward themselves scientist institution then.",
+        "bio": "Even lay agent decision station. Light agree read should case successful visit staff.\nBlood evening low throw choose rate store on. Only station forget could behavior society cultural standard."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
