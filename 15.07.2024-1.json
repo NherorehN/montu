@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlyn Harris",
+    "age": 98,
+    "address": {
+        "street": "Kyle Trafficway",
+        "city": "Collinsport",
+        "state": "Ohio",
+        "zip": "68198"
+    },
+    "contact": {
+        "phone": "351-782-7810",
+        "servicePhone": "800172170"
+    },
+    "birthday": "1927-17-08",
+    "ip": "155.133.103.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion adult word rather difference tell next. Hot phone sense on many least today. Medical camera themselves at include administration.",
+        "bio": "Wall at remember language. Poor figure day physical. Management mother age week form.\nCampaign military could which might true establish."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
