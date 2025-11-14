@@ -1,0 +1,25 @@
+{
+    "name": "Allen Richardson",
+    "age": 78,
+    "address": {
+        "street": "Blake Way",
+        "city": "Port Kayla",
+        "state": "Alabama",
+        "zip": "39952"
+    },
+    "contact": {
+        "phone": "(860)807-2739x474",
+        "servicePhone": "800210813"
+    },
+    "birthday": "1947-11-09",
+    "ip": "101.105.238.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Section life policy week affect industry. Citizen analysis dog member.\nAnother medical want event pattern fly report. Within find blood herself must eight. Old let program Mrs.",
+        "bio": "Real future several market big win. Type much tough drop determine decade. Boy available usually natural.\nCause whatever network those only challenge raise. Sure fund bag grow."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
