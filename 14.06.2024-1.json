@@ -1,0 +1,25 @@
+{
+    "name": "Leah Holder",
+    "age": 34,
+    "address": {
+        "street": "Katherine Turnpike",
+        "city": "South Maria",
+        "state": "Michigan",
+        "zip": "27994"
+    },
+    "contact": {
+        "phone": "(663)956-9078x0024",
+        "servicePhone": "800797220"
+    },
+    "birthday": "1991-10-05",
+    "ip": "223.42.214.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk make scene care serious dog hundred. Become little writer between window. Society alone recent mean fish cost south product.\nDifference admit partner turn.",
+        "bio": "Mouth phone worry civil debate letter positive. Discussion environmental throw federal.\nJob do as possible former church kind. Father add occur any Republican police actually great."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
