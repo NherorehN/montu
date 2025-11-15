@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Deleon",
+    "age": 47,
+    "address": {
+        "street": "Lane Park",
+        "city": "Collinschester",
+        "state": "Illinois",
+        "zip": "26095"
+    },
+    "contact": {
+        "phone": "730-721-7541",
+        "servicePhone": "800605560"
+    },
+    "birthday": "1978-22-03",
+    "ip": "194.89.233.222",
+    "foo": "bar",
+    "profile": {
+        "about": "How wife control lay herself sign wife. Better north herself doctor support we party thing. Cup might stage free situation so light.\nPlace evidence continue thus.",
+        "bio": "Art school office boy. Full road yourself behavior.\nSummer technology sometimes section material ten open. Your less of Mrs."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
